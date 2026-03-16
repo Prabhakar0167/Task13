@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ffbf00;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .menu-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .menu-card {
+            background: #fff;
+            width: 300px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .menu-card h2 {
+            font-size: 24px;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        .menu-section h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .menu-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+        }
+
+        .menu-card ul li {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .order-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 16px;
+            background: #6f275f;
+            color: #fff;
+        }
+
+        .order-btn:hover {
+            background: #cf0606; 
+        }  
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <div class="menu-card">
+            <h2>Pastries</h2>
+            <p>Life is short, eat dessert first!</p>
+            <hr color="yellow">
+            <div class="menu-section">
+                <h3>Bread</h3>
+                <ul>
+                    <li>Baguette <span>120.00</span></li>
+                    <li>Bagel <span>120.00</span></li>
+                    <li>English Muffin <span>110.00</span></li>
+                </ul>
+            </div>
+            <div class="menu-section">
+                <h3>Pie</h3>
+                <ul>
+                    <li>Pumpkin Pie <span>350.00</span></li>
+                    <li>Blue Berry Pie <span>405.00</span></li>
+                    <li>Raspberry Pie <span>360.00</span></li>
+                </ul>
+                <hr color="yellow">
+            </div>
+             <a href="#" class="order-btn">Order Now!</a>                                 
+        </div>
+
+        <div class="menu-card">
+            <h2>Drinks</h2>
+            <p>Drinks from heaven!</p>
+            <hr color="yellow">
+            <div class="menu-section">
+                <h3>Hot</h3>
+                <ul>
+                    <li>Barako <span>100.00</span></li>
+                    <li>Espresso <span>100.00</span></li>
+                    <li>White Mocha <span>110.00</span></li>
+                </ul>
+            </div>
+            <div class="menu-section">
+                <h3>Cold</h3>
+                <ul>
+                    <li>Frappucino <span>100.00</span></li>
+                    <li>Matcha <span>105.00</span></li>
+                    <li>Iced Americano <span>100.00</span></li>
+                </ul>
+                <hr color="yellow">
+            </div>
+            <a href="#" class="order-btn">Order Now!</a>
+        </div>
+
+        <div class="menu-card">
+            <h2>Snacks</h2>
+            <p class="tagline">Snacks and bites for delights</p>
+            <hr color="yellow">
+            <div class="menu-section">
+                <h3>Filipino</h3>
+                <ul>
+                    <li>Lumpiang Shanghai <span>200.00</span></li>
+                    <li>Mani <span>80.00</span></li>
+                    <li>Turon <span>110.00</span></li>
+                </ul>
+            </div>
+            <div class="menu-section">
+                <h3>Mexican</h3>
+                <ul>
+                    <li>Nachos <span>100.00</span></li>
+                    <li>Burrito <span>200.00</span></li>
+                    <li>Tamales <span>95.00</span></li>
+                </ul>
+            </div>
+            <hr color="yellow">
+            <a href="#" class="order-btn">Order Now!</a>
+        </div>
+    </div>
+</body>
+</html>
